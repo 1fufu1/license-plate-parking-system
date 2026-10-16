@@ -1,0 +1,12 @@
+# 车牌识别与停车场管理系统 —— 依赖
+# 安装：pip install -r requirements.txt
+PyQt5>=5.15,<6
+opencv-python>=4.5
+numpy>=1.21
+Pillow>=9.0
+openpyxl>=3.0
+matplotlib>=3.5
+
+# ---- 可选：深度学习车牌识别引擎（精度最高，安装约 100MB）----
+# 注意：必须使用 onnxruntime < 1.20，1.20 及以上版本与 PyQt5 5.15 同进程会直接崩溃。
+# pip install hyperlpr3 "onnxruntime<1.20"
